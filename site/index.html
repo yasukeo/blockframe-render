@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download Blockframe Render, a local Python animation tool for vertical 3D shorts.">
+  <meta name="theme-color" content="#111326">
+  <title>Blockframe Render | Download for Windows</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <header class="top shell">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>Blockframe Render</a>
+    <nav aria-label="Main navigation"><a href="#setup">Setup</a><a href="https://github.com/yasukeo/blockframe-render">GitHub <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main id="top">
+    <section class="hero shell" aria-labelledby="headline">
+      <div class="hero-copy">
+        <p class="release">Version 1.0.0 <span></span> Windows</p>
+        <h1 id="headline">Build a scene.<br><em>Render a short.</em></h1>
+        <p class="intro">The Python renderer behind <cite>The Time Watch</cite>. Animate block-style 3D scenes and export vertical MP4s with your own audio and captions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="/blockframe-render-1.0.0.zip" download>Download for Windows <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="#setup">View setup <span aria-hidden="true">↘</span></a>
+        </div>
+        <p class="fine">ZIP with the installer, source code, and a sample scene.</p>
+      </div>
+      <figure class="hero-figure">
+        <div class="picture">
+          <img src="/assets/sample.webp" width="720" height="1280" alt="A block-style traveler in a rainlit city facing a glowing violet portal, rendered in Blockframe.">
+        </div>
+        <figcaption><span>Rendered with Blockframe</span><span>Sample scene</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <div class="shell setup-layout">
+        <div>
+          <h2 id="setup-title">Run your first render.</h2>
+          <p class="setup-lead">Set up Windows once, then render the included six-second scene.</p>
+          <aside class="requirements" aria-label="System requirements">
+            <h3>What you need</h3>
+            <ul>
+              <li>64-bit Windows and <a href="https://www.python.org/downloads/windows/">Python 3.11–3.14</a></li>
+              <li><a href="https://ffmpeg.org/download.html">FFmpeg</a> on your PATH</li>
+              <li>A graphics driver with OpenGL 3.3 support</li>
+            </ul>
+          </aside>
+        </div>
+        <ol class="steps">
+          <li><div><h3>Extract the ZIP</h3><p>Keep the files together in the extracted folder.</p></div></li>
+          <li><div><h3>Run setup.cmd</h3><p>It installs the Python dependencies into a local virtual environment and checks your setup.</p></div></li>
+          <li><div><h3>Render the sample</h3><p>Open PowerShell in the extracted folder and run:</p>
+            <div class="command"><code id="demo-command">.\blockframe.cmd demo --output demo.mp4</code><button type="button" data-copy="demo-command">Copy</button></div>
+          </div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="extend shell" aria-labelledby="extend-title">
+      <div>
+        <h2 id="extend-title">Make it yours.</h2>
+        <p>Edit the included Python scene, then bring your narration or music and a timed SRT file to render the whole short.</p>
+      </div>
+      <div class="command second"><code id="custom-command">.\blockframe.cmd render examples\first_scene.py --audio narration.wav --captions captions.srt --output short.mp4</code><button type="button" data-copy="custom-command">Copy</button></div>
+      <a class="text-link" href="https://github.com/yasukeo/blockframe-render#scene-api">Read the scene API <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="foot shell">
+    <span class="brand"><span class="mark" aria-hidden="true"></span>Blockframe Render</span>
+    <span>Version 1.0.0</span>
+    <a href="https://github.com/yasukeo/blockframe-render">Source on GitHub ↗</a>
+  </footer>
+</body>
+</html>

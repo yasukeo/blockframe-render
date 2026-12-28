@@ -1,0 +1,7 @@
+1
+00:00:00,300 --> 00:00:02,300
+Every frame starts with a scene.
+
+2
+00:00:02,350 --> 00:00:04,700
+Add a camera, light, and motion.
